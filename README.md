@@ -53,7 +53,7 @@ ChatGPTの答えは必ずしも正確ではありません。ここに掲載し�
 ### テーマ１：イールドカーブと主成分分析
 - Part 1で公開
 
-- [リプレイ・ファイルの実行](jgb_analysis.html?raw=true)
+- [リプレイ・ファイルの実行](jgb_analysis.html)
 - [実行用パッケージのダウンロード](jgb_analysis.zip?raw=true)
 
 ### EfficientFrontier.html 
