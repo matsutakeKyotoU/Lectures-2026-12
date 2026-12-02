@@ -61,10 +61,10 @@
 ### テーマ 1：イールドカーブと主成分分析
 - Part 1で公開
 
-
+<!--
 - [リプレイファイルの実行](https://matsutakeKyotoU.github.io/Lectures-2026-12/replays/jgb_analysis.html)
 - [実行用プログラムパッケージのダウンロード](https://matsutakeKyotoU.github.io/Lectures-2026-12/packages/jgb_analysis.zip)
-
+-->
 
 ### テーマ 2：株式ポートフォリオ最適化 
 - Part 1で公開
