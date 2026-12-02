@@ -59,15 +59,19 @@
 ## サンプル分析
 
 ### テーマ 1：イールドカーブと主成分分析
-- Part 1で公開
-
 <!--
-- [リプレイファイルの実行](https://matsutakeKyotoU.github.io/Lectures-2026-12/replays/jgb_analysis.html)
-- [実行用プログラムパッケージのダウンロード](https://matsutakeKyotoU.github.io/Lectures-2026-12/packages/jgb_analysis.zip)
+- Part 1で公開
 -->
 
+- [リプレイファイルの実行](https://matsutakeKyotoU.github.io/Lectures-2026-12/replays/jgb_analysis.html)
+- [実行用プログラムパッケージのダウンロード](https://matsutakeKyotoU.github.io/Lectures-2026-12/packages/jgb_analysis.zip)
+
 ### テーマ 2：株式ポートフォリオ最適化 
+<!--
 - Part 1で公開
+-->
+- [リプレイファイルの実行](https://matsutakeKyotoU.github.io/Lectures-2026-12/replays/core30_session.html)
+- [実行用プログラムパッケージのダウンロード](https://matsutakeKyotoU.github.io/Lectures-2026-12/packages/core30_session.zip)
 
 ### テーマ 3：オプション理論とBlack-Scholesモデル
 - Part 2で公開
