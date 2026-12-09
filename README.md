@@ -70,11 +70,19 @@
 <!--
 - Part 1で公開
 -->
+
 - [リプレイファイルの実行](https://matsutakeKyotoU.github.io/Lectures-2026-12/replays/core30_session.html)
 - [実行用プログラムパッケージのダウンロード](https://matsutakeKyotoU.github.io/Lectures-2026-12/packages/core30_session.zip)
 
 ### テーマ 3：オプション理論とBlack-Scholesモデル
+
+<!--
 - Part 2で公開
+-->
+
+- [リプレイファイルの実行](https://matsutakeKyotoU.github.io/Lectures-2026-12/replays/bs_session.html)
+- [実行用プログラムパッケージのダウンロード](https://matsutakeKyotoU.github.io/Lectures-2026-12/packages/bs_session.zip)
+
 
 ---
 
